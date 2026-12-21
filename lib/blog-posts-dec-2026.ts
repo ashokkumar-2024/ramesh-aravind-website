@@ -12,6 +12,9 @@ const DAIJI_SOURCES = src([
   ["Daijiworld: 'Daiji' teaser wows audiences with striking costume design (28 Sep 2025)", "https://daijiworld.com/news/newsDisplay?newsID=1293641"],
   ["DT Next: Ramesh Aravind's Daiji teaser unveiled (Sep 2025)", "https://www.dtnext.in/entertainment/cinema/ramesh-aravinds-daiji-teaser-unveiled-846192"],
   ["Daijiworld: Sivasri Skandaprasad turns playback singer with 'Daiji' (31 Oct 2026)", "https://daijiworld.com/news/newsDisplay?newsID=1334018"],
+  ["ETV Bharat Kannada: Daiji release date announced (25 Nov 2026)", "https://www.etvbharat.com/kn/entertainment/ramesh-aravind-starrer-daiji-release-date-announce-kas26112500905"],
+  ["Vijayavani: Daiji release date fixed (26 Nov 2026)", "https://www.vijayavani.net/cinevani/sandalwood/ramesh-aravind-starrer-daiji-release-date-announced"],
+  ["Asianet Suvarna: Ramesh Aravind on his birthday, Daiji and new projects (11 Sep 2026)", "https://kannada.asianetnews.com/sandalwood/kannada-actor-ramesh-aravind-birthday-special-actor-talks-about-daiji-and-his-upcoming-projects-gvd/articleshow-bgr06zm"],
   ["Official teaser: DAIJI – The Beginning (YouTube)", "https://www.youtube.com/watch?v=DNIIyoj5YxM"],
 ])
 
@@ -20,10 +23,10 @@ export const decemberPosts: BlogPost[] = [
     slug: "daiji-movie-ramesh-aravind",
     published: PUBLISHED,
     title: "Daiji Movie: Everything About Ramesh Aravind's Kannada Horror Thriller",
-    description: "Daiji is a Kannada horror thriller starring Dr Ramesh Aravind as Surya, directed by Akash Srivatsa. Cast, story, music, teaser and release update.",
+    description: "Daiji, the Kannada horror thriller starring Dr Ramesh Aravind as Surya, releases on 14 January 2027 (Sankranti). Cast, story, music and teaser.",
     question: "What is the Daiji movie?",
     keywords: ["Daiji movie", "Daiji Kannada movie", "Ramesh Aravind Daiji", "Daiji horror thriller", "Daiji Akash Srivatsa", "Ramesh Aravind new movie"],
-    html: `<p><strong><em>Daiji</em> is an upcoming Kannada horror thriller starring Dr Ramesh Aravind in the lead role of Surya.</strong> It is directed by Akash Srivatsa, who also directed Ramesh Aravind in <em>Shivaji Surathkal</em> and its sequel, and is produced under the Vibha Kashyap Productions banner. <em>Daiji</em> is Ramesh Aravind's 106th film as a lead actor.</p>
+    html: `<p><strong><em>Daiji</em> is a Kannada psychological horror thriller starring Dr Ramesh Aravind in the lead role of Surya, releasing in theatres across Karnataka on 14 January 2027, Makara Sankranti.</strong> It is directed by Akash Srivatsa, who also directed Ramesh Aravind in <em>Shivaji Surathkal</em> and its sequel, and is produced by Ravi Kashyap and Sudha Kashyap under the Vibha Kashyap Productions banner. <em>Daiji</em> is Ramesh Aravind's 106th film as a lead actor.</p>
 <h2>Daiji at a glance</h2>
 <table>
 <tbody>
@@ -32,13 +35,13 @@ export const decemberPosts: BlogPost[] = [
 <tr><td>Lead actor</td><td>Dr Ramesh Aravind as Surya</td></tr>
 <tr><td>Director and editor</td><td>Akash Srivatsa</td></tr>
 <tr><td>Screenplay</td><td>Abhijith Y R and Akash Srivatsa</td></tr>
-<tr><td>Banner</td><td>Vibha Kashyap Productions</td></tr>
+<tr><td>Producers</td><td>Ravi Kashyap and Sudha Kashyap (Vibha Kashyap Productions)</td></tr>
 <tr><td>Also known as</td><td><em>Daiji – The Beginning</em></td></tr>
-<tr><td>Status (Dec 2026)</td><td>Post-production; release date to be announced</td></tr>
+<tr><td>Release date</td><td>14 January 2027 (Makara Sankranti), in theatres</td></tr>
 </tbody>
 </table>
 <h2>What is Daiji about?</h2>
-<p>The makers have not released a full synopsis. The title refers to a spirit deity, which director Akash Srivatsa describes as "a ghost god", drawn from spiritual beliefs. The story idea came from the producer, who says it is based on a real incident he witnessed while abroad. Read more in <a href="/blog/daiji-meaning-and-story">What does Daiji mean?</a></p>
+<p>The makers have not released a full synopsis. The title refers to a spirit deity, which director Akash Srivatsa describes as "a ghost god", drawn from spiritual beliefs. The story idea came from producer Ravi Kashyap, who says it is based on a real incident he witnessed while abroad; Ramesh Aravind has described it as a story set in the UK, with an English ghost rather than an Indian one. A sunflower is central to the mystery. Read more in <a href="/blog/daiji-meaning-and-story">What does Daiji mean?</a></p>
 <h2>What has Ramesh Aravind said about Daiji?</h2>
 <p>When the teaser came out in September 2025, Ramesh Aravind told Daijiworld: "This isn't your run-of-the-mill horror film. The story is layered, and Akash has brought a fresh narrative structure to the genre." He compared the experience to his long association with the director K. Balachander, under whom he acted in ten films, and said he looked forward to continuing "that same creative energy with Akash".</p>
 <h2>Who else is in Daiji?</h2>
@@ -46,7 +49,7 @@ export const decemberPosts: BlogPost[] = [
 <h2>Daiji music</h2>
 <p>The film has songs sung by Sonu Nigam and by Sivasri Skandaprasad, who makes her Kannada playback debut with <em>Daiji</em>. Music is by Judah Sandhy, Nakul Abhyankar and Sachin Basrur. Details are in <a href="/blog/daiji-songs-music">Daiji songs and music</a>.</p>
 <h2>When will Daiji release?</h2>
-<p>As of December 2026 the film is in post-production, with sound mixing and visual effects under way. The makers have said the release date will be announced soon. See the <a href="/blog/daiji-release-date">latest Daiji release update</a>.</p>
+<p><em>Daiji</em> releases in theatres on <strong>14 January 2027</strong>, the festival of Makara Sankranti. The makers announced the date in November 2026. See <a href="/blog/daiji-release-date">Daiji release date</a>.</p>
 ${DAIJI_SOURCES}`,
   },
   {
@@ -56,7 +59,7 @@ ${DAIJI_SOURCES}`,
     description: "Full cast and crew of Daiji: Ramesh Aravind as Surya, Radhika Narayan as Bhoomi, Diganth as Gagan, directed by Akash Srivatsa.",
     question: "Who is in the cast of Daiji?",
     keywords: ["Daiji cast", "Daiji cast and crew", "Daiji Radhika Narayan", "Daiji Diganth", "Daiji director", "Daiji music director"],
-    html: `<p><strong>Dr Ramesh Aravind leads the cast of <em>Daiji</em> as Surya, with Radhika Narayan as Bhoomi and Diganth as Gagan, Surya's younger brother.</strong> The Kannada horror thriller is directed and edited by Akash Srivatsa.</p>
+    html: `<p><strong>Dr Ramesh Aravind leads the cast of <em>Daiji</em> as Surya, with Radhika Narayan as Bhoomi and Diganth as Gagan, Surya's younger brother.</strong> The Kannada horror thriller is directed and edited by Akash Srivatsa and releases on 14 January 2027.</p>
 <h2>Daiji cast</h2>
 <table>
 <thead><tr><th>Actor</th><th>Role</th></tr></thead>
@@ -79,11 +82,12 @@ ${DAIJI_SOURCES}`,
 <tr><td>Director</td><td>Akash Srivatsa</td></tr>
 <tr><td>Screenplay</td><td>Abhijith Y R, Akash Srivatsa</td></tr>
 <tr><td>Editing</td><td>Akash Srivatsa</td></tr>
-<tr><td>Banner</td><td>Vibha Kashyap Productions</td></tr>
+<tr><td>Producers</td><td>Ravi Kashyap, Sudha Kashyap (Vibha Kashyap Productions)</td></tr>
 <tr><td>Music</td><td>Judah Sandhy, Nakul Abhyankar, Sachin Basrur</td></tr>
 <tr><td>Lyrics</td><td>Dhananjaya (two songs), Sachin Basrur (one song)</td></tr>
 <tr><td>Cinematography</td><td>Shreesha Kuduvalli</td></tr>
 <tr><td>Costume design</td><td>Lakshmi Krishna</td></tr>
+<tr><td>Casting</td><td>Sunayana</td></tr>
 </tbody>
 </table>
 <p>Press reports spell some names differently (for example "Jude Sandy" and "Shrish Kooduvalli"); the spellings above follow the most recent coverage.</p>
@@ -94,17 +98,19 @@ ${DAIJI_SOURCES}`,
     slug: "daiji-meaning-and-story",
     published: PUBLISHED,
     title: "What Does Daiji Mean? The Title and the Real Story Behind the Film",
-    description: "Daiji means a spirit deity, or 'ghost god'. The Ramesh Aravind film is based on a real incident its producer witnessed abroad.",
+    description: "Daiji means a spirit deity, or 'ghost god'. The Ramesh Aravind film is set in the UK and based on a real incident its producer witnessed abroad.",
     question: "What does Daiji mean?",
     keywords: ["Daiji meaning", "what is Daiji", "Daiji story", "Daiji real incident", "Daiji spirit deity", "Daiji Ramesh Aravind story"],
     html: `<p><strong>"Daiji" refers to a spirit deity, which director Akash Srivatsa describes as "a ghost god", an element drawn from spiritual beliefs.</strong> The film of that name, starring Dr Ramesh Aravind, is a Kannada horror thriller built around this idea.</p>
 <h2>Where did the story come from?</h2>
 <p>The story idea came from the film's producer. Speaking at the time of the teaser, he said: "Ten years ago, I had narrated this story to director Akash Srivatsa. The idea is based on a real incident I witnessed while abroad." In October 2026 the producers again described <em>Daiji</em> as "a story rooted in real-life incidents".</p>
-<p>That foreign connection shows on screen: the cast includes international actors such as Alexandra Taylor and Sandy Higgins alongside the Kannada cast.</p>
+<p>Ramesh Aravind has said the film is set in the UK and that its ghost is an English one rather than an Indian one. That foreign connection shows on screen: the cast includes international actors such as Alexandra Taylor and Sandy Higgins alongside the Kannada cast.</p>
 <h2>Is Daiji a regular horror film?</h2>
 <p>According to its makers, no. Coverage of the teaser described an intense, dark tone with "a psychological edge unlike conventional horror flicks". Ramesh Aravind put it this way: "This isn't your run-of-the-mill horror film. The story is layered, and Akash has brought a fresh narrative structure to the genre."</p>
 <h2>What is the plot of Daiji?</h2>
-<p>A full synopsis has not been released. What is known is that Ramesh Aravind plays Surya, Diganth plays his younger brother Gagan, and Radhika Narayan plays Bhoomi. Everything else is being kept for the theatre.</p>
+<p>A full synopsis has not been released. Ramesh Aravind plays Surya, Diganth plays his younger brother Gagan, and Radhika Narayan plays Bhoomi. Surya, Bhoomi and Gagana mean sun, earth and sky, and the director says the three characters stand for these basic elements of nature. A sunflower, a symbol of sunlight, hope and renewal, is tied to a mystery around a child's birth.</p>
+<h2>Why does Daiji release on Sankranti?</h2>
+<p>Makara Sankranti marks the day the sun changes its path and enters Makara. Director Akash Srivatsa says the team chose the date because the film explores hidden mysteries of the life cycle, and its hero is named after the sun.</p>
 <h2>Why is it also called Daiji – The Beginning?</h2>
 <p>The official teaser is titled <em>Daiji – The Beginning</em>. The makers have not said whether this means further films are planned.</p>
 <p>More: <a href="/blog/daiji-movie-ramesh-aravind">Daiji movie overview</a> · <a href="/blog/daiji-cast-and-crew">Daiji cast and crew</a></p>
@@ -130,7 +136,7 @@ ${DAIJI_SOURCES}`,
 <h2>What did Ramesh Aravind say at the time?</h2>
 <p>"This isn't your run-of-the-mill horror film," he said. "The story is layered, and Akash has brought a fresh narrative structure to the genre."</p>
 <h2>Is there a Daiji trailer?</h2>
-<p>Not yet. In 2025 the makers said the trailer would follow, and as of December 2026 the film is finishing post-production. The trailer is expected closer to the release date. See <a href="/blog/daiji-release-date">Daiji release date: latest update</a>.</p>
+<p>Not yet. The film releases on 14 January 2027, and the trailer is expected before then. See <a href="/blog/daiji-release-date">Daiji release date: latest update</a>.</p>
 ${DAIJI_SOURCES}`,
   },
   {
@@ -157,37 +163,39 @@ ${DAIJI_SOURCES}`,
 <h2>Who wrote the lyrics?</h2>
 <p>Dhananjaya wrote the lyrics for two songs. Sachin Basrur wrote the words for the track he sings.</p>
 <h2>When will the Daiji songs be released?</h2>
-<p>The song titles and release dates have not been announced. Audio releases usually come shortly before a film opens in theatres; follow the <a href="https://www.instagram.com/ramesh.aravind.official/" rel="noopener" target="_blank">official Instagram</a> and <a href="https://www.youtube.com/c/RameshAravindOfficial" rel="noopener" target="_blank">YouTube channel</a> for announcements.</p>
+<p>The song titles have not been announced. With the film releasing on 14 January 2027, the songs are expected in the weeks before; follow the <a href="https://www.instagram.com/ramesh.aravind.official/" rel="noopener" target="_blank">official Instagram</a> and <a href="https://www.youtube.com/c/RameshAravindOfficial" rel="noopener" target="_blank">YouTube channel</a> for announcements.</p>
 <p>More: <a href="/blog/daiji-movie-ramesh-aravind">Daiji movie overview</a></p>
 ${DAIJI_SOURCES}`,
   },
   {
     slug: "daiji-release-date",
     published: PUBLISHED,
-    title: "Daiji Release Date: Latest Update on Ramesh Aravind's Film (December 2026)",
-    description: "Daiji release date update: the Ramesh Aravind film has finished shooting and is in post-production. The makers say the date will be announced soon.",
+    title: "Daiji Release Date: Ramesh Aravind's Film Releases on 14 January 2027",
+    description: "Daiji releases in theatres across Karnataka on 14 January 2027, Makara Sankranti. Release timeline, why Sankranti, and where to get updates.",
     question: "When is Daiji releasing?",
     keywords: ["Daiji release date", "Daiji release", "Daiji movie release date", "Ramesh Aravind upcoming movie", "Daiji OTT"],
-    html: `<p><strong>No official release date for <em>Daiji</em> has been announced yet.</strong> As of December 2026 the film has finished shooting and is in post-production, with sound mixing and visual effects (VFX) work under way. The makers have said the release date will be announced soon.</p>
+    html: `<p><strong><em>Daiji</em> releases in theatres across Karnataka on 14 January 2027, the festival of Makara Sankranti.</strong> The makers announced the date with a new poster in late November 2026.</p>
 <h2>Daiji timeline so far</h2>
 <table>
 <thead><tr><th>When</th><th>Milestone</th></tr></thead>
 <tbody>
 <tr><td>September 2025</td><td>Teaser, <em>Daiji – The Beginning</em>, released</td></tr>
 <tr><td>2026</td><td>Shooting completed; film enters post-production</td></tr>
+<tr><td>September 2026</td><td>New poster released on Ramesh Aravind's birthday</td></tr>
 <tr><td>October 2026</td><td>Songs recorded with Sonu Nigam and Sivasri Skandaprasad; sound mixing and VFX under way</td></tr>
-<tr><td>Next</td><td>Trailer, songs and release date announcement</td></tr>
+<tr><td>November 2026</td><td>Release date announced: 14 January 2027</td></tr>
+<tr><td>14 January 2027</td><td>Theatrical release on Makara Sankranti</td></tr>
 </tbody>
 </table>
-<h2>What about the dates on movie websites?</h2>
-<p>Some film listing sites show tentative dates, including mid-January 2027. These have not been confirmed by the makers, so treat them as placeholders. When the date is fixed it will be announced on the official channels.</p>
+<h2>Why Sankranti?</h2>
+<p>Makara Sankranti is the day the sun changes its path. Director Akash Srivatsa says the team chose it because the film explores hidden mysteries of the life cycle; the hero, Surya, is named after the sun. Read more in <a href="/blog/daiji-meaning-and-story">What does Daiji mean?</a></p>
 <h2>Will Daiji release on OTT?</h2>
 <p><em>Daiji</em> is planned as a theatrical release. No streaming partner has been announced.</p>
 <h2>Where to get official updates</h2>
 <ul>
 <li><a href="https://www.instagram.com/ramesh.aravind.official/" rel="noopener" target="_blank">Dr Ramesh Aravind on Instagram</a></li>
 <li><a href="https://www.youtube.com/c/RameshAravindOfficial" rel="noopener" target="_blank">Official YouTube channel</a></li>
-<li>This blog, which will be updated when the date is announced</li>
+<li>This blog</li>
 </ul>
 <p>More: <a href="/blog/daiji-movie-ramesh-aravind">Daiji movie overview</a> · <a href="/blog/ramesh-aravind-2026-year-in-review">Ramesh Aravind in 2026</a></p>
 ${DAIJI_SOURCES}`,
@@ -280,10 +288,10 @@ ${src([
     slug: "ramesh-aravind-2026-year-in-review",
     published: PUBLISHED,
     title: "Ramesh Aravind in 2026: KD The Devil, Daiji and Upcoming Movies",
-    description: "Dr Ramesh Aravind's 2026: KD: The Devil, a song in Raktha Kashmira, the Kannadada Dhruva Thare honour, Daiji in post-production and films coming next.",
+    description: "Dr Ramesh Aravind's 2026: KD: The Devil, Raktha Kashmira, the Kannadada Dhruva Thare and Udaya Kannadiga honours, and Daiji releasing 14 January 2027.",
     question: "What are Ramesh Aravind's latest and upcoming movies?",
     keywords: ["Ramesh Aravind 2026", "Ramesh Aravind latest movie", "Ramesh Aravind upcoming movies", "KD The Devil Ramesh Aravind", "Raktha Kashmira", "Yours Sincerely Raam"],
-    html: `<p><strong>In 2026 Dr Ramesh Aravind appeared in <em>KD: The Devil</em> and <em>Raktha Kashmira</em>, received the "Kannadada Dhruva Thare" honour from Prajavani, and completed his 106th lead film, the horror thriller <em>Daiji</em>.</strong> Here is his year, and what comes next.</p>
+    html: `<p><strong>In 2026 Dr Ramesh Aravind appeared in <em>KD: The Devil</em> and <em>Raktha Kashmira</em>, received the "Kannadada Dhruva Thare" honour from Prajavani, and completed his 106th lead film, the horror thriller <em>Daiji</em>, which releases on 14 January 2027.</strong> Here is his year, and what comes next.</p>
 <h2>Films released in 2026</h2>
 <table>
 <thead><tr><th>Film</th><th>Released</th><th>Role</th></tr></thead>
@@ -294,18 +302,21 @@ ${src([
 </table>
 <p><em>KD: The Devil</em>, starring Dhruva Sarja, began streaming on ZEE5 on 5 June 2026 in Kannada, with dubbed versions in Tamil, Telugu and Malayalam. Ramesh Aravind has described Dharma as a righteous man who believes in doing things the right way.</p>
 <h2>Honours in 2026</h2>
-<p>In June 2026 Prajavani conferred on him the title "Kannadada Dhruva Thare" for his contribution to Kannada culture, cinema, literature and society. <a href="/blog/kannadada-dhruva-thare-prajavani-cine-sammana-2026">Read more</a>.</p>
+<ul>
+<li><strong>June 2026:</strong> Prajavani conferred on him the title "Kannadada Dhruva Thare" for his contribution to Kannada culture, cinema, literature and society. <a href="/blog/kannadada-dhruva-thare-prajavani-cine-sammana-2026">Read more</a>.</li>
+<li><strong>October 2026:</strong> he received the Udaya Kannadiga 2026 award from Sun Udaya, saying it honours Kannadigas and Kannada identity with pride.</li>
+</ul>
 <h2>Upcoming Ramesh Aravind movies</h2>
 <table>
 <thead><tr><th>Film</th><th>His role</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td><em><a href="/blog/daiji-movie-ramesh-aravind">Daiji</a></em></td><td>Lead (Surya)</td><td>Post-production; release date to be announced</td></tr>
+<tr><td><em><a href="/blog/daiji-movie-ramesh-aravind">Daiji</a></em></td><td>Lead (Surya)</td><td>Releases 14 January 2027</td></tr>
 <tr><td><em>Yours Sincerely Raam</em></td><td>Actor; directed by Vikhyath A R</td><td>Completed</td></tr>
 <tr><td><em>Thunthuru</em></td><td>Actor; directed by Mussanje Mahesh</td><td>Upcoming</td></tr>
 <tr><td><em>Butterfly</em></td><td>Director; Kannada remake of the Hindi film <em>Queen</em></td><td>Awaiting release</td></tr>
 </tbody>
 </table>
-<p>Release dates for these films have not been officially announced.</p>
+<p>Apart from <em>Daiji</em>, release dates for these films have not been officially announced.</p>
 <h2>Where to follow him</h2>
 <p>Dr Ramesh Aravind shares event appearances, talks and film updates with more than a million followers on <a href="https://www.instagram.com/ramesh.aravind.official/" rel="noopener" target="_blank">Instagram</a>, and longer talks on his <a href="https://www.youtube.com/c/RameshAravindOfficial" rel="noopener" target="_blank">YouTube channel</a>.</p>
 <p>More: <a href="/blog/ramesh-aravind-movies-guide">Ramesh Aravind movies guide</a> · <a href="/movies">Filmography</a></p>
@@ -314,6 +325,8 @@ ${src([
   ["Wikipedia: KD: The Devil", "https://en.wikipedia.org/wiki/KD:_The_Devil"],
   ["DT Next: Ramesh Aravind joins KD – The Devil", "https://www.dtnext.in/entertainment/cinema/ramesh-aravind-joins-dhruva-sarja-shilpa-shetty-kundra-sanjay-dutt-starrer-kd-the-devil-745502"],
   ["Filmibeat: Ramesh Aravind movies", "https://www.filmibeat.com/celebs/ramesh-aravind.html"],
+  ["Public TV: Udaya Kannadiga 2026 award (Oct 2026)", "https://publictv.in/udaya-kannadiga-2026-award-program/"],
+  ["ETV Bharat Kannada: Daiji release date announced (25 Nov 2026)", "https://www.etvbharat.com/kn/entertainment/ramesh-aravind-starrer-daiji-release-date-announce-kas26112500905"],
   ["Wikipedia: Ramesh Aravind", "https://en.wikipedia.org/wiki/Ramesh_Aravind"],
 ])}`,
   },
