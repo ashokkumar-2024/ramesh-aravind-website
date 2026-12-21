@@ -4,7 +4,7 @@ import { BASE_URL, PERSON_ID } from "@/lib/site-facts"
 import { blogPosts } from "@/lib/blog-posts"
 
 const PATH = "/blog"
-const DESCRIPTION = "Articles about Dr Ramesh Aravind: his biography, movies, films as director, awards and frequently asked questions."
+const DESCRIPTION = "Articles about Dr Ramesh Aravind: his new film Daiji, recent honours and events, biography, movies, films as director, awards and FAQs."
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -28,7 +28,7 @@ export default function BlogIndex() {
       path={PATH}
       title="Blog"
       schema={[blogSchema]}
-      intro={<p><strong>Articles about Dr Ramesh Aravind</strong>: his life and career, his films as actor and director, his awards, and answers to the questions people ask most.</p>}
+      intro={<p><strong>Articles about Dr Ramesh Aravind</strong>: his new film <em>Daiji</em>, recent honours and events, his life and career, his films as actor and director, his awards, and answers to the questions people ask most.</p>}
     >
       <ul className="grid gap-5 sm:grid-cols-2">
         {blogPosts.map((p) => (

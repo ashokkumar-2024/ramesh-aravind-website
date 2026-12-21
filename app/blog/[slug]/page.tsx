@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { BASE_URL, PERSON_ID } from "@/lib/site-facts"
-import { blogPosts, BLOG_PUBLISHED } from "@/lib/blog-posts"
+import { blogPosts, postDate } from "@/lib/blog-posts"
 
 export const dynamicParams = false
 
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: post.description,
     keywords: post.keywords,
     alternates: { canonical: url },
-    openGraph: { type: "article", title: post.title, description: post.description, url, images: ["/Ra7.jpg"], publishedTime: BLOG_PUBLISHED },
+    openGraph: { type: "article", title: post.title, description: post.description, url, images: ["/Ra7.jpg"], publishedTime: postDate(post) },
   }
 }
 
@@ -30,6 +30,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const post = blogPosts.find((p) => p.slug === slug)
   if (!post) notFound()
   const url = `${BASE_URL}/blog/${post.slug}`
+  const date = postDate(post)
+  const dateLabel = new Date(date + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
 
   const schema = [
     {
@@ -39,8 +41,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       description: post.description,
       url,
       mainEntityOfPage: url,
-      datePublished: BLOG_PUBLISHED,
-      dateModified: BLOG_PUBLISHED,
+      datePublished: postDate(post),
+      dateModified: postDate(post),
       image: `${BASE_URL}/Ra7.jpg`,
       keywords: post.keywords.join(", "),
       about: { "@id": PERSON_ID },
@@ -74,7 +76,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </nav>
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 leading-tight">{post.title}</h1>
         <p className="text-sm mb-8 opacity-75 font-[var(--font-body)]">
-          Published <time dateTime={BLOG_PUBLISHED}>17 November 2026</time>
+          Published <time dateTime={date}>{dateLabel}</time>
         </p>
         <div className="blog-body font-[var(--font-body)]" dangerouslySetInnerHTML={{ __html: post.html }} />
 

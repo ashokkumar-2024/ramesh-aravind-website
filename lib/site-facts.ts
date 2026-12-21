@@ -78,6 +78,8 @@ export const honours = [
   { year: "2015", name: "Pride of Zee Kannada", detail: "Zee Kutumba Awards" },
   { year: "2018", name: "Nadaprabhu Kempegowda Award", detail: "" },
   { year: "2022", name: "Honorary Doctorate", detail: "Rani Channamma University, Belagavi, for his contribution to cinema" },
+  { year: "2025", name: "Dr Ramesh Aravind Day", detail: "23 August proclaimed by the City of Austin, Texas, at the Day of Gratitude Gala 2025" },
+  { year: "2026", name: "Kannadada Dhruva Thare", detail: "Honorary title from Prajavani at the Prajavani Cine Sammana 2026, for contribution to Kannada culture, cinema, literature and society" },
   { year: "", name: "Dr. Shivarama Karanth Award", detail: "" },
 ]
 
